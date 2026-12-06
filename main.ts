@@ -1,8 +1,7 @@
-import { mkdirSync as mkDirLoan, writeFileSync as wrFileLoan } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 
-const loanLine =
-  "AI coding agents are payday loans for software: you ship in 10 minutes and repay with interest at 3 a.m. for 3 years.";
-
-const loanOutDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-mkDirLoan(loanOutDir, { recursive: true });
-wrFileLoan(`${loanOutDir}/entry.txt`, `${loanLine}\n`, "utf8");
+const testimonyLine =
+  "The agent writes the code and the tests, so the suite stopped testing and started testifying.";
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(outputDir, { recursive: true });
+writeFileSync(`${outputDir}/entry.txt`, testimonyLine);
