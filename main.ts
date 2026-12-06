@@ -1,6 +1,8 @@
-import { mkdirSync as hotMk, writeFileSync as hotWr } from "node:fs";
-import { join as hotJoin } from "node:path";
-const hotLine = "AI coding agents don't write bad code; they write code nobody reads, and code nobody reads is worse than bad code.";
-const hotOut = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-hotMk(hotOut, { recursive: true });
-hotWr(hotJoin(hotOut, "entry.txt"), hotLine + "\n", "utf8");
+import { mkdirSync as mkDirLoan, writeFileSync as wrFileLoan } from "node:fs";
+
+const loanLine =
+  "AI coding agents are payday loans for software: you ship in 10 minutes and repay with interest at 3 a.m. for 3 years.";
+
+const loanOutDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkDirLoan(loanOutDir, { recursive: true });
+wrFileLoan(`${loanOutDir}/entry.txt`, `${loanLine}\n`, "utf8");
